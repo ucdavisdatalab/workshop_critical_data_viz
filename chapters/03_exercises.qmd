@@ -2,7 +2,7 @@
 
 ## Step one: Read data critically
 
-In this section, you will learn the difference between denotative, connotatative, and deconstructive readings of a dataset; how to do each; and why all three are necessary in order to analyze and visualize your data accurately and responsibly.
+In this section, you will learn the difference between denotative, connotative, and deconstructive readings of a dataset; how to do each; and why all three are necessary in order to analyze and visualize your data accurately and responsibly.
 
 **In your breakout room:** Using the links provided above, explore the dataset assigned to your group. Choose *one* variable to read denotatively, connotatively, and deconstructively. Select one person to report on these readings to the workshop as a whole.
 
