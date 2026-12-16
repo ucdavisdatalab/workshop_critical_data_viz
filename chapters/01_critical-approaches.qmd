@@ -10,7 +10,7 @@ To build a responsible data visualization of a variable in a dataset, you should
 
 To illustrate this process, let's look at a published visualization of population by sex from the U.S. Census:
 
-![](/images/CriticalDataViz_USPopulation_Ruggles_et_al_2020.JPG)
+![](/images/CriticalDataViz_USPopulation_Ruggles_et_al_2020.JPG){fig-alt="Bar chart titled U.S. Population by Sex, 1870-2010. Stacked bars for each census year show the number of male and female people, rising from about 40 million to about 310 million. The only source note is the IPUMS USA citation. There is no bar for 1890."}
 
 A careful read of the data, its documentation, and surrounding literature behind in this visualization tells us:
 
@@ -29,7 +29,7 @@ Using what you learned above, you can now start to think about creating a more r
 
 Using those principles, we can improve the visualization:
 
-![](/images/CriticalDataViz_USPopulation_Merchant_2020.JPG)
+![](/images/CriticalDataViz_USPopulation_Merchant_2020.JPG){fig-alt="The same stacked bar chart, retitled Sex Classification in the U.S. Census, 1870-2010, with the legend renamed Sex Classification. A longer note explains the samples used, that Alaska and Hawaii are left out before 1960, that the 1890 records were lost in a fire, and that sex was assigned by the census taker before 1960 and self-reported after."}
 
 ## Step 3: Visceralize Your Data
 
