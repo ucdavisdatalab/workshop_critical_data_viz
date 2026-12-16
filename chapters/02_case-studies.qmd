@@ -1,6 +1,6 @@
 # Case Studies
 
-This workshop will involve some group work in breakout rooms. In our first breakout session, you will be able to choose the group you want to join. If possible, please join one that has no more than seven other members (eight people total). Make a note of the group number so that you can return to the same group for subsequent breakout sessions. Please work with the dataset assigned to your group:
+This workshop will involve some group work in breakout rooms. In our first breakout session, you will be able to choose the group you want to join. If possible, please join one that has no more than seven other members (eight people total). Make a note of the group number so that you can return to the same group for subsequent breakout sessions. Please work with the dataset assigned to your group. During each breakout, add your notes to your group's section of the [breakout board](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp) (it opens in FigJam).
 
 ## Groups 1 and 2: Covid-19 deaths
 
@@ -9,7 +9,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [What counts?](https://theconversation.com/died-from-or-died-with-covid-19-we-need-a-transparent-approach-to-counting-coronavirus-deaths-145438)
  * **Controversy:** [Why we don't know the true death rate](https://www.nytimes.com/2020/04/17/us/coronavirus-death-rate.html); [Trump suggests virus death count is inflated](https://www.nytimes.com/2020/05/22/us/politics/coronavirus-trump-death-toll.html)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/1h2mnf2ZWB2xgShCNRMWAuOXLeI7exSAmmpqtH2kUgbM/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-5)
 
 ## Groups 3 and 4: Hurricane Maria death toll
 
@@ -19,7 +19,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [Controversy](https://www.nytimes.com/2018/06/02/us/puerto-rico-death-tolls.html)
  * [Further reading](https://www.nature.com/articles/d41586-019-00442-0)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/10DkGnmQrgbNCt-8SyVGQsHFAsHImzBPUO83Qm7cXtHc/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-16)
 
 ## Groups 5 and 6: Drone warfare civilian casualties
 
@@ -29,7 +29,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [Controversy](https://www.nytimes.com/2019/03/30/opinion/drones-civilian-casulaties-trump-obama.html)
  * [Further reading](https://www.cmu.edu/chrs/statistics_program/conflict-death-events/counting-civilian-casualties.html)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/1DBIqbdk-Walc99K0fGrKoh03jtvlcWvUkZkb5eTi9Sk/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-27)
 
 ## Groups 7 and 8: Maternal mortality
 
@@ -39,7 +39,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [Controversy](https://www.tandfonline.com/doi/pdf/10.1016/S0968-8080(11)37550-7)
  * [Further reading](https://www.cdc.gov/nchs/data/series/sr_03/sr03_044-508.pdf)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/1jBIbvCSbJ4liP_g8nOu_2Nqb2PP8NuFL1hMOozF1T58/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-38)
 
 ## Groups 9 and 10: Police shootings
 
@@ -48,7 +48,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [What counts?](https://www.motherjones.com/anti-racism-police-protest/2020/06/we-still-dont-really-know-how-many-americans-are-killed-or-injured-by-police/)
  * [Controversy](https://www.brookings.edu/blog/how-we-rise/2020/06/26/theres-truth-in-numbers-in-policing-until-there-isnt/)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/1DSTFMyHvse9AdcRUtXOTc4G8Jqyu9NZXWy8_Gl7G5zM/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-49)
 
 ## Groups 11 and 12: Medical error deaths
 
@@ -57,4 +57,4 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [What counts?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3211566/)
  * [Controversy](https://www.propublica.org/article/study-urges-cdc-to-revise-count-of-deaths-from-medical-error)
 
-[Jamboard for Breakout Sessions](https://jamboard.google.com/d/10AJN8dGj_jtOncinakaF7zOj6wpKiXzbGvZO9xrT474/edit?usp=sharing)
+[Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-60)

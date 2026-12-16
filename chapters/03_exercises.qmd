@@ -4,7 +4,7 @@
 
 In this section, you will learn the difference between denotative, connotative, and deconstructive readings of a dataset; how to do each; and why all three are necessary in order to analyze and visualize your data accurately and responsibly.
 
-**In your breakout room:** Using the links provided above, explore the dataset assigned to your group. Choose *one* variable to read denotatively, connotatively, and deconstructively. Select one person to report on these readings to the workshop as a whole.
+**In your breakout room:** Using the links for your group in [Case Studies](02_case-studies.qmd), explore the dataset assigned to your group. Choose *one* variable to read denotatively, connotatively, and deconstructively. Add your readings to your group's section of the [breakout board](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp), and select one person to report on them to the workshop as a whole.
 
 ## Step two: Visualize your data responsibly
 
