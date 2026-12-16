@@ -25,7 +25,7 @@ This workshop will involve some group work in breakout rooms. In our first break
 
  * [History and provenance](https://www.lawfaremedia.org/article/meta-study-drone-strike-casualties)
  * [Data](https://www.thebureauinvestigates.com/projects/drone-war)
- * [What counts?](https://web.law.columbia.edu/sites/default/files/microsites/human-rights-institute/COLUMBIACounting%20Drone%20Strike%20DeathsSUMMARY.pdf)
+ * [What counts?](https://scholarship.law.columbia.edu/human_rights_institute/51)
  * [Controversy](https://www.nytimes.com/2019/03/30/opinion/drones-civilian-casulaties-trump-obama.html)
  * [Further reading](https://www.cmu.edu/chrs/statistics_program/conflict-death-events/counting-civilian-casualties.html)
 
@@ -36,7 +36,7 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [History and provenance](https://www.propublica.org/article/how-many-american-women-die-from-causes-related-to-pregnancy-or-childbirth)
  * [Data](https://data.unicef.org/resources/data_explorer/unicef_f/?ag=UNICEF&df=GLOBAL_DATAFLOW&ver=1.0&dq=.MNCH_MMR+MNCH_LTR_MATERNAL_DEATH+MNCH_MATERNAL_DEATHS..&startPeriod=2016&endPeriod=)
  * [What counts?](https://journalofethics.ama-assn.org/article/who-counts-what-counts-place-and-limits-perinatal-mortality-measures/2018-03)
- * [Controversy](https://www.tandfonline.com/doi/pdf/10.1016/S0968-8080(11)37550-7)
+ * [Controversy](https://doi.org/10.1016/S0968-8080(11)37550-7)
  * [Further reading](https://www.cdc.gov/nchs/data/series/sr_03/sr03_044-508.pdf)
 
 [Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-38)
@@ -46,13 +46,13 @@ This workshop will involve some group work in breakout rooms. In our first break
  * [History and provenance](https://time.com/5861953/police-reform-use-of-force-database/)
  * **Data:** [Washington Post](https://www.washingtonpost.com/graphics/investigations/police-shootings-database/); [Mapping Police Violence](https://mappingpoliceviolence.org/)
  * [What counts?](https://www.motherjones.com/anti-racism-police-protest/2020/06/we-still-dont-really-know-how-many-americans-are-killed-or-injured-by-police/)
- * [Controversy](https://www.brookings.edu/blog/how-we-rise/2020/06/26/theres-truth-in-numbers-in-policing-until-there-isnt/)
+ * [Controversy](https://www.brookings.edu/articles/theres-truth-in-numbers-in-policing-until-there-isnt/)
 
 [Breakout board for your group](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp?node-id=1-49)
 
 ## Groups 11 and 12: Medical error deaths
 
- * **History and provenance:** [Johns Hopkins University](https://www.hopkinsmedicine.org/news/media/releases/study_suggests_medical_errors_now_third_leading_cause_of_death_in_the_us); [British Medical Journal](http://www.tirf-labs.com/med%20error%20bmj.i2139.full.pdf)
+ * **History and provenance:** [Johns Hopkins University](https://hub.jhu.edu/2016/05/03/medical-errors-third-leading-cause-of-death/); [British Medical Journal](https://doi.org/10.1136/bmj.i2139)
  * [Data](https://oig.hhs.gov/oei/reports/oei-06-09-00090.pdf)
  * [What counts?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3211566/)
  * [Controversy](https://www.propublica.org/article/study-urges-cdc-to-revise-count-of-deaths-from-medical-error)
