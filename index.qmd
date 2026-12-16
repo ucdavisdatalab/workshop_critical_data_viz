@@ -1,0 +1,21 @@
+# Overview {.unnumbered}
+
+:::{.callout-note title="Learning Goals" collapse="false"}
+After this workshop, participants should be able to:
+
+* Critically read a dataset and its documentation
+* Use the principles of data feminism to visualize data responsibly
+* Consider visceralizing data in addition to visualizing them
+:::
+
+This workshop led by UC Davis' Data Feminism research and learning cluster unpacks the subjective process of data visualization and its relationship to concepts of diversity, equity and inclusion. We’ll critically explore how data can be used to uphold and perpetuate, or quantify and demonstrate structural oppression. Through this workshop learners will practice the technique of “data visceralization,” the process of experiencing differences in data and understanding them viscerally.
+
+## Before We begin
+
+This workshop provides strategies for thinking critically about your data and help you visualize your data in more responsible and responsive ways. It will also help you consider how to present your data in meaningful ways that demonstrate impact and evoke emotion. This workshop will not provide technical instruction in data visualization. You can apply the frameworks described here to create data visualizations via any technology or medium.
+
+This workshop will be interactive - you will work through case studies with your colleagues, brainstorm together, and share out what you have uncovered.
+
+This workshop arose from efforts by the [UC Davis DataLab's Data Feminism research and learning cluster](https://datalab.ucdavis.edu/data-feminism/), established by Drs. Merchant, Poirier and Reynolds in fall of 2019 with support from the [Feminist Research Institute](https://fri.ucdavis.edu/).
+
+*You are welcome to use this workshop "reader" and the materials herein for your own instruction, provided that appropriate attribution is given.*

@@ -1,0 +1,9 @@
+# Resources
+
+Check out our curated [Data Feminism reading list](https://www.zotero.org/groups/2324756/data_feminism/items).
+
+D'lgnazio, C., and Klein, L. 2020. [Data Feminism](https://data-feminism.mitpress.mit.edu/). Cambridge, Massachusetts: The MIT Press.
+
+Cifor, M., Garcia, P., Cowan, T.L., Rault, J., Sutherland, T., Chan, A., Rhode, J., Hoffmann, A.L., Salehi, N., Nakamura, L. 2019. Feminist Data Manifest-No. Retrieved from: [https://www.manifestno.com/](https://www.manifestno.com/).
+
+UC Davis affiliates are welcome to join [DataLab's Data Feminism research and learning cluster](https://datalab.ucdavis.edu/data-feminism/).
