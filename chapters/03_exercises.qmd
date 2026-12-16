@@ -1,0 +1,19 @@
+# Exercises
+
+## Step one: Read data critically
+
+In this section, you will learn the difference between denotative, connotative, and deconstructive readings of a dataset; how to do each; and why all three are necessary in order to analyze and visualize your data accurately and responsibly.
+
+**In your breakout room:** Using the links for your group in [Case Studies](02_case-studies.qmd), explore the dataset assigned to your group. Choose *one* variable to read denotatively, connotatively, and deconstructively. Add your readings to your group's section of the [breakout board](https://www.figma.com/board/QApfBZ3nSTcnsN4ZP2TRAp), and select one person to report on them to the workshop as a whole.
+
+## Step two: Visualize your data responsibly
+
+In this section, you will learn how to apply your denotative, connotative, and deconstructive readings to standard data visualizations. We will go over some of the principles of feminist data visualization — such as acknowledging your standpoint, showing your work, and giving credit where due — and discuss how to use them in practice.
+
+**In your breakout room:** How would you visualize the variable you analyzed in the previous step? How would you incorporate the principles of feminist data visualization? What kind of argument would your visualization make? Choose one person to report back to the workshop.
+
+## Step three: Visceralize your data
+
+In this section, we will discuss strategies for going beyond standard data visualizations to consider ways of presenting data that might evoke the appropriate emotions in your audience.
+
+**In your breakout room:** If you were not constrained by standard data visualization software (or your own artistic abilities), how would you visceralize the variable you have been working with? Choose one person to report back to the workshop.
